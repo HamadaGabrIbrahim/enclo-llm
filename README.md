@@ -7,7 +7,7 @@ so you can read every line of what gets sent.
 ## Trial setup (macOS / Linux)
 
 ```sh
-git clone https://github.com/<owner>/enclo-llm.git
+git clone https://github.com/HamadaGabrIbrahim/enclo-llm.git
 cd enclo-llm
 ./setup.sh
 ```
