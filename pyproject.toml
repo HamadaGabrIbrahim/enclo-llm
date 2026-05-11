@@ -1,0 +1,28 @@
+[project]
+name = "enclo-llm"
+version = "0.1.0"
+description = "Local proxy that lets OpenCode/Aider talk to private Enclo GPU inference"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Enclo" }]
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "httpx>=0.27",
+    "typer>=0.12",
+]
+
+[project.scripts]
+enclo = "enclo_llm.cli:main"
+
+[project.urls]
+Homepage = "https://enclo.ai"
+Repository = "https://github.com/enclo/enclo-llm"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["enclo_llm"]
